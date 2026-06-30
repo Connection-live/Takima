@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takima</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="shortcut icon" href="./images/favicon.svg" type="image/x-icon">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="header__nav">
+                <img class="header__logotype" src="../images/logo.svg" alt="Логотип Takima">
+
+                <nav>
+                    <ul class="header__list">
+                        <li><a class="header__list-item" href="./index.html">Главная</a></li>
+                        <li class="has-submenu">
+                            <span class="header__list-item">Светильники</span>
+                            <ul class="submenu">
+                                <li><a class="submenu__item" href="./sl1-50.html">Takima SL1-50</a></li>
+                                <li><a class="submenu__item" href="./sl1-100.html">Takima SL1-100</a></li>
+                                <li><a class="submenu__item" href="./sl1-150.html">Takima SL1-150</a></li>
+                            </ul>
+                        </li>
+                        <li><a class="header__list-item" href="#company">О компании</a></li>
+                        <li><a class="header__list-item" href="#contact">Сотрудничество</a></li>
+                        <li><a class="header__list-item" href="#contact">Контакты</a></li>
+                    </ul>
+                </nav>
+
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <a class="header__button header__button--desktop" href="tel:+79604328999">+7 960 432-89-99</a>
+                    <div class="header__social">
+                        <a href="mailto:takimalight@gmail.com" class="header__social-link">
+                            <img src="../images/icons/email_icon.png" alt="Email">
+                        </a>
+                        <a href="https://instagram.com/..." target="_blank" class="header__social-link">
+                            <img src="../images/icons/instagramm_icon.png" alt="Instagram">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="burger" id="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="mobile-menu" id="mobileMenu">
+                <nav>
+                    <ul class="mobile-menu__list">
+                        <li><a class="mobile-menu__item active" href="#">Главная</a></li>
+                        <li class="has-submenu">
+                            <span class="mobile-menu__item">Светильники</span>
+                            <ul class="mobile-submenu">
+                                <li><a class="mobile-submenu__item" href="#">Takima SL1-50</a></li>
+                                <li><a class="mobile-submenu__item" href="#">Takima SL1-100</a></li>
+                                <li><a class="mobile-submenu__item" href="#">Takima SL1-150</a></li>
+                            </ul>
+                        </li>
+                        <li><a class="mobile-menu__item" href="#company">О компании</a></li>
+                        <li><a class="mobile-menu__item" href="#contact">Сотрудничество</a></li>
+                        <li><a class="mobile-menu__item" href="#contact">Контакты</a></li>
+                    </ul>
+                </nav>
+                <a class="header__button mobile-menu__button" href="tel:+79604328999">+7 960 432-89-99</a>
+                <div class="mobile-menu__social">
+                    <a href="mailto:takimalight@gmail.com" class="mobile-menu__social-link">
+                        <img src="../images/icons/email_icon.png" alt="Email">
+                    </a>
+                    <a href="https://instagram.com/..." target="_blank" class="mobile-menu__social-link">
+                        <img src="../images/icons/instagramm_icon.png" alt="Instagram">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__container">
+                <img class="hero__image" src="../images/hero-image.png" alt="Современный интерьер с подвесными светильниками">
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="features__container">
+                <div class="feature">
+                    <div class="feature__text">
+                        <div class="feature__combo">
+                            <h3 class="feature__title">Надежность изделия</h3>
+                            <p class="feature__desc">В производстве используется высококачественный алюминий</p>
+                        </div>
+                        <div class="feature__combo">
+                            <h3 class="feature__title">Долговечность</h3>
+                            <p class="feature__desc">Не менее 50 000 часов качественного освещения</p>
+                        </div>
+                        <div class="feature__combo">
+                            <h3 class="feature__title">Гарантия</h3>
+                            <p class="feature__desc">Предоставляем гарантию на 24 месяца для всех покупателей</p>
+                        </div>
+                    </div>
+                    <div class="model">
+                        <h2 class="model__title">Новое поколение светильников</h2>
+                        <iframe class="feature__3d"
+                            title="3D модель светильника Takima SL1"
+                            frameborder="0"
+                            allowfullscreen
+                            mozallowfullscreen="true"
+                            webkitallowfullscreen="true"
+                            allow="autoplay; fullscreen; xr-spatial-tracking"
+                            xr-spatial-tracking
+                            execution-while-out-of-viewport
+                            execution-while-not-rendered
+                            web-share
+                            src="https://sketchfab.com/models/0945c783d3064bd4a99ac88cbb1e0969/embed">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-list">
+            <h2>Выберите свой свет</h2>
+            <div class="product-list__wrapper">
+                <div class="product-list__card small">
+                    <h3 class="product-list__title">Takima SL1-50</h3>
+                    <a class="product-list__button" href="#">Подробнее</a>
+                </div>
+                <div class="product-list__card average">
+                    <h3 class="product-list__title">Takima SL1-100</h3>
+                    <a class="product-list__button" href="#">Подробнее</a>
+                </div>
+                <div class="product-list__card big">
+                    <h3 class="product-list__title">Takima SL1-150</h3>
+                    <a class="product-list__button" href="#">Подробнее</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="description">
+            <p class="description__left">
+                <span class="bold"  id="company">Takima</span> — это не просто светильники. Это свет с характером, рожденный в Ингушетии. 
+                Мы создаем освещение, которое не только выполняет свою функцию, но и придает 
+                пространству индивидуальность.
+            </p>
+            <div class="description__right">
+                <h3 class="description__title">Мы — Takima</h3>
+                <p class="description__desc">
+                    Наши светильники серии SL1 (50, 100, 150) — результат сочетания 
+                    высококачественного алюминия, современного дизайна и надежной сборки. 
+                    Они обеспечивают не менее 50 000 часов качественного освещения и 
+                    сопровождаются гарантией на 24 месяца.
+                </p>
+                <p class="description__desc description__desc--last">
+                    Мы гордимся тем, что каждый наш продукт — это отражение нашей страсти 
+                    к свету и стремления к совершенству. Takima — когда свет становится 
+                    искусством.
+                </p>
+            </div>
+        </section>
+
+        <section class="photo">
+            <div class="photo__item"></div>
+            <div class="photo__item"></div>
+            <div class="photo__item"></div>
+            <div class="photo__item"></div>
+        </section>
+    </main>
+
+    <section class="form" id="contact">
+    <div class="form__info">
+        <h3 class="form__text">Всегда на связи</h3>
+        <p class="form__work">Работаем по всей РФ</p>
+        <a class="form__number" href="tel:+79604328999">+7 (960) 432 89 99</a>
+        <p class="form__work-date">Пн-пт с 9:00 до 18:00</p>
+        <a class="form__email-text" href="mailto:takimalight@gmail.com">takimalight@gmail.com</a>
+    </div>
+
+    <form action="#" class="form__feedback">
+        <div class="form__group">
+            <label for="user-name">Имя</label>
+            <input type="text" id="user-name" class="form__user-name" placeholder="Иван">
+        </div>
+
+        <div class="form__group">
+            <label for="user-email">Почта</label>
+            <input type="email" id="user-email" class="form__email-input" placeholder="email@example.com">
+        </div>
+
+        <div class="form__group">
+            <label for="user-tel">Номер</label>
+            <div class="form__phone-wrapper">
+                <select class="form__phone-code" id="phone-code">
+                    <option value="+7">Россия (+7)</option>
+                    <option value="+7">Казахстан (+7)</option>
+                    <option value="+380">Украина (+380)</option>
+                    <option value="+375">Беларусь (+375)</option>
+                    <option value="+1">США (+1)</option>
+                    <option value="+82">Корея (+82)</option>
+                    <option value="+86">Китай (+86)</option>
+                </select>
+                <input type="tel" id="user-tel" class="form__tel" placeholder="(___) ___-__-__">
+            </div>
+        </div>
+
+        <div class="form__personal-data">
+            <input type="checkbox" id="form__accept" class="form__personal-date">
+            <label for="form__accept">Я соглашаюсь на обработку персональных данных</label>
+        </div>
+
+        <button type="submit" class="form__button">Обсудить сотрудничество</button>
+    </form>
+</section>
+
+    <script>
+        const burger = document.getElementById('burger');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                burger.classList.remove('active');
+                mobileMenu.classList.remove('active');
+            });
+        });
+
+        document.querySelectorAll('.mobile-menu .has-submenu > span').forEach(item => {
+            item.addEventListener('click', function(e) {
+                e.preventDefault();
+                const parent = this.closest('.has-submenu');
+                parent.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
